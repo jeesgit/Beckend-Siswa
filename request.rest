@@ -1,0 +1,33 @@
+GET http://localhost:5000/api/siswa
+
+###
+GET http://localhost:5000/api/siswa/7
+
+###
+POST http://localhost:5000/api/siswa
+Content-Type: application/json
+
+{
+    "kode_siswa":19982027,
+    "nama_siswa":"Jees",
+    "alamat_siswa":"Aimas",
+    "tgl_lahir": "1998-04-04",
+    "jurusan":"SI"
+}
+
+###
+PUT http://localhost:5000/api/siswa/3
+Content-Type: application/json
+
+{
+    "kode_siswa":19982027,
+    "nama_siswa":"Jees",
+    "alamat_siswa":"Aimas",
+    "tgl_lahir": "1998-04-04",
+    "jurusan":"Matematika"
+}
+
+###
+DELETE http://localhost:5000/api/siswa/3
+
+
